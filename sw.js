@@ -1,6 +1,6 @@
 const scope = self.registration.scope
 const prefix = 'sidao-' + scope + '-'
-const cacheName = prefix + 'v2'
+const cacheName = prefix + 'winter-2027'
 const images = ['avatar.png','apple-touch-icon.png','manifest.webmanifest']
 const asset = /^assets\/index-[\w-]+\.(?:js|css)$/
 
